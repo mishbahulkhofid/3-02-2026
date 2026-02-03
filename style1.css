@@ -1,0 +1,61 @@
+body {
+    background-color: #f0f2f5;
+    background-image: linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.5)), 
+                      url('https://via.placeholder.com/1920x1080'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+.main-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background-color: rgb(138, 131, 131);
+    width: 350px;          
+    height: auto;          
+    padding: 30px;         
+    margin: 20px;          
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #2c3e50;         
+    font-family: 'Arial', sans-serif; 
+    font-size: 28px;        
+    text-align: center;    
+    text-decoration: none;  
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #0d0e0e;
+    font-size: 16px;
+    line-height: 1.6;      
+    text-align: justify;   
+}
+
+.btn-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #3498db;
+    text-decoration: underline; 
+    font-weight: bold;
+}
+.mish{
+    color: #000000;
+    font-size: 16px;
+    line-height: 1.6;    
+    text-align: justify;   
+    text-decoration: underline;
+    font-style:oblique;
+}body{
+background-image: url("https://i.pinimg.com/736x/fb/e5/a6/fbe5a6e9cf51325a821c841bcfac4276.jpg");}
